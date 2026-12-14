@@ -6,45 +6,72 @@ Replace every "Write here" line. Look at the assignment, Part 6, for examples.
 Write rules about HOW to work. Do not write features here: features go in specs. -->
 
 ## 1. About the project
-<!-- 2 or 3 lines: what is this app, and who uses it? -->
-Write here
+
+A web app for a welfare desk.
+Volunteers use it to register families and distribute monthly ration.
+The app helps manage family records, stock and ration distribution.
 
 ## 2. Tech and folders
-<!-- Which tools? Which folder holds what? -->
+
 - Next.js (App Router) with TypeScript. Tests with Vitest.
-- Write here: what goes in app/, lib/, tests/ and specs/
+- `app/` contains Next.js pages and UI components.
+- `lib/` contains business rules and utility functions.
+- `tests/` contains Vitest test files.
+- `specs/` contains feature specifications and acceptance criteria.
 
 ## 3. Commands
+
 - Install: `npm install`
 - Run the app: `npm run dev`, then open http://localhost:3000
 - Run tests: `npm test`
 - Check the build: `npm run build`
 
 ## 4. How we work
-<!-- The order AI must follow. Example: read the spec first, one task at a time, stop after each task. -->
-- Write here
+
+- Read the feature's spec, plan and tasks before starting.
+- Work on one task at a time, then stop.
+- Follow the task order written in `tasks.md`.
+- Ask the user if requirements are unclear.
 
 ## 5. Code rules
-<!-- Example: keep business rules in lib/ only. Small functions. Simple names. -->
-- Write here
+
+- Keep business rules inside `lib/`.
+- Write small functions with clear and meaningful names.
+- Use TypeScript and follow the existing project style.
+- Do not install new libraries without asking the user.
 
 ## 6. Testing rules
-<!-- Example: every rule in the spec has a test. Never delete or skip a test to make it pass. -->
-- Write here
+
+- Every acceptance criterion must have a test with its rule ID.
+- Run `npm test` after every task.
+- Never delete, skip or weaken tests just to make them pass.
+- Test valid inputs, invalid inputs and important edge cases.
 
 ## 7. Git rules
-<!-- Example: one branch per feature. Never push straight to main. Commit message style. -->
-- Write here
+
+- Create a separate branch for each feature or task.
+- Never commit directly to the `main` branch.
+- Commit after completing and checking each task.
+- Use clear commit messages that describe the change.
 
 ## 8. Safety and data
-<!-- Example: made-up data only. Never show a full CNIC. Ask before installing a package or deleting a file. -->
-- Write here
+
+- Use made-up data for development and testing.
+- Never expose a family's full CNIC or private information.
+- Never put API keys, passwords or secrets in source code.
+- Ask before deleting files or changing important project settings.
 
 ## 9. A task is done when
-<!-- Your checklist. Example: tests pass, build passes, tasks.md ticked. -->
-- Write here
+
+- The task's requirements have been completed.
+- Relevant tests have been written and passed.
+- `npm test` passes successfully.
+- `npm run build` completes successfully.
+- The task is ticked in `tasks.md`.
+- Changes are reviewed and committed on the correct branch.
 
 ## 10. Function names (do not change)
+
 The lead's tests use these. They are written in `lib/ration-desk.ts`.
 - Keep every name, input and output in `lib/ration-desk.ts`. Build the insides only.
 - `lib/ration-desk.ts` holds the rules only. No React, no localStorage, no database code in it.
